@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Tejraj0319/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0594-longest-harmonious-subsequence](https://github.com/Tejraj0319/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [1748-sum-of-unique-elements](https://github.com/Tejraj0319/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [1763-longest-nice-substring](https://github.com/Tejraj0319/leetcode-solutions/tree/master/1763-longest-nice-substring) |
 | [3866-first-unique-even-element](https://github.com/Tejraj0319/leetcode-solutions/tree/master/3866-first-unique-even-element) |
 ## Math
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/Tejraj0319/leetcode-solutions/tree/master/0459-repeated-substring-pattern) |
 | [0680-valid-palindrome-ii](https://github.com/Tejraj0319/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Tejraj0319/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1763-longest-nice-substring](https://github.com/Tejraj0319/leetcode-solutions/tree/master/1763-longest-nice-substring) |
 ## Array
 |  |
 | ------- |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Tejraj0319/leetcode-solutions/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/Tejraj0319/leetcode-solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Tejraj0319/leetcode-solutions/tree/master/0268-missing-number) |
+| [1763-longest-nice-substring](https://github.com/Tejraj0319/leetcode-solutions/tree/master/1763-longest-nice-substring) |
 ## Simulation
 |  |
 | ------- |
@@ -165,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Tejraj0319/leetcode-solutions/tree/master/0169-majority-element) |
+| [1763-longest-nice-substring](https://github.com/Tejraj0319/leetcode-solutions/tree/master/1763-longest-nice-substring) |
 ## Counting
 |  |
 | ------- |
@@ -187,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Tejraj0319/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Tejraj0319/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1652-defuse-the-bomb](https://github.com/Tejraj0319/leetcode-solutions/tree/master/1652-defuse-the-bomb) |
+| [1763-longest-nice-substring](https://github.com/Tejraj0319/leetcode-solutions/tree/master/1763-longest-nice-substring) |
 ## Queue
 |  |
 | ------- |
